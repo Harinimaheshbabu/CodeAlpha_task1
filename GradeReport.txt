@@ -1,0 +1,13 @@
+--- Student Grade Report ---
+Name         Grade    Remark    
+----------------------------------
+harini       56       Average   
+arjun        98       Excellent 
+nithi        30       Fail      
+
+Class Statistics:
+-----------------
+Total Students : 3
+Average Score  : 61.33
+Highest Score  : 98
+Lowest Score   : 30
